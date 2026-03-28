@@ -1,46 +1,42 @@
 <h1 align="center">Hi 👋, I'm a CSE Student</h1>
-
 <p align="center">
-  🚀 Full Stack Developer | 🤖 AI/ML Enthusiast | 💻 Problem Solver
+  <b>Full Stack Developer | AI/ML Enthusiast</b>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Developer;AI%2FML+Learner;DSA+Enthusiast;Building+Real+World+Projects" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" />
+  <i>"Magic lies in mastering the fundamentals."</i>
 </p>
 
 ---
 
-## 🔥 About Me
+## 🧙‍♀️ About Me
 
-* 🎓 3rd Year CSE Student
-* 💡 Passionate about building real-world projects
-* 🌱 Currently learning **MERN Stack + DSA (Java) + AI/ML**
-* ⚡ Focused on becoming industry-ready
+* 🎓 3rd Year Computer Science Engineering Student
+* 💡 Interested in building efficient and scalable applications
+* 🌱 Currently learning **MERN Stack, DSA, and AI/ML**
+* ⚡ Focused on strong fundamentals and consistent growth
 
 ---
 
-## 🚀 Tech Stack
+## ⚡ Tech Stack — Spellbook
 
-### 💻 Languages
+### 🪄 Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=java\&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
 
-### 🌐 Frontend
+### 🧪 Frontend
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
 
-### ⚙️ Backend
+### 🧩 Backend
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)
+![MVC](https://img.shields.io/badge/MVC-Architecture-blue?style=for-the-badge)
 
 ### 🛠️ Tools
 
@@ -50,22 +46,6 @@
 
 ---
 
-## 📊 GitHub Analytics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical" />
+  ⚡ <i>Discipline builds skill. Skill creates impact.</i>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical" />
-</p>
-
----
-
-## 🐍 Contribution Snake (Auto Animation)
-
-<p align="center">
-  <img src="https://github.com/YOUR_USERNAME/YOUR_USERNAME/blob/output/github-contribution-grid-snake.svg" />
-</p>
-
