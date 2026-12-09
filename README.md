@@ -1,57 +1,98 @@
-<h1 align="center">Hi 👋, I'm a CSE Student</h1>
+<h1 align="center">Hi 👋, I'm Swati Rai</h1>
+
+<h3 align="center">DevOps &amp; Cloud Engineer in the making · Full-Stack Developer</h3>
+
 <p align="center">
-  <b>Full Stack Developer | DevOps Enthusiast | DSA (C++)</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=I+automate+infrastructure+with+Terraform+%26+Ansible;I+ship+apps+through+CI%2FCD+pipelines;I+build+full-stack+apps+with+React+%26+Node.js;Build.+Automate.+Deploy.+Improve." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <i>"Magic lies in mastering the fundamentals and building systems that scale."</i>
+  <img src="https://img.shields.io/badge/B.Tech_CSE-Graduating_2027-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open_to-Internships_%26_Full--time_roles-brightgreen?style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=swatiriya&label=Profile%20Views&color=0e75b6&style=flat-square" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🧙‍♀️ About Me
+## ⚡ About Me
 
-* 🎓 3rd Year Computer Science Engineering Student
-* 💻 Strong focus on **Data Structures & Algorithms using C++**
-* 🌐 Building full-stack applications with modern technologies
-* 🚀 Continuously improving problem-solving and development skills
+I'm a final-year Computer Science student who enjoys the space between writing code and running it in production. I build full-stack apps, then containerize, automate and deploy them on the cloud.
+
+- 🔭 **Currently working on:** deepening Kubernetes and scalable system design
+- 🧠 **Currently practising:** Data Structures & Algorithms in C++
+- 🎯 **Aiming for:** DevOps, Cloud, Platform Engineering and SRE roles
+- 💬 **Ask me about:** CI/CD with Jenkins, Terraform + Ansible workflows, Socket.IO real-time apps
 
 ---
 
-## ⚡ Tech Stack — Spellbook
+## 🛠️ Tech Stack
 
-### 🪄 Languages
+| | |
+|---|---|
+| **☁️ DevOps & Cloud** | ![](https://skillicons.dev/icons?i=aws,docker,terraform,ansible,jenkins,githubactions,linux,nginx,bash) |
+| **💻 Languages** | ![](https://skillicons.dev/icons?i=c,cpp,python,js,ts,php) |
+| **⚙️ Backend** | ![](https://skillicons.dev/icons?i=nodejs,express,django,laravel) |
+| **🎨 Frontend** | ![](https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap) |
+| **🗄️ Databases** | ![](https://skillicons.dev/icons?i=mongodb,mysql,sqlite) |
+| **🔧 Tools** | ![](https://skillicons.dev/icons?i=git,github,postman,vscode) |
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
+**Also:** Socket.IO · REST APIs · Nagios · MVC/MVT · OOP · Computer Networks · Operating Systems
 
+---
 
+## 🚀 Featured Projects
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+### ☁️ [CloudDeploy](https://github.com/swatiriya/YOUR-REPO) — Self-Service Environment Provisioning
+Request a test environment from a web UI and get it provisioned, configured and tracked automatically, then destroyed when no longer needed.
 
-### 🧩 Backend
+- Provisions AWS infrastructure on demand with **Terraform**
+- Configures servers automatically with **Ansible**
+- Tracks the full environment lifecycle: create → monitor → destroy
+- 📉 *Impact: add a number here, e.g. "cut environment setup from hours to ~X minutes"*
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)
-![MVC](https://img.shields.io/badge/MVC-Architecture-blue?style=for-the-badge)
+`React` `Node.js` `MongoDB` `AWS` `Terraform` `Ansible` `Docker`
 
-### ⚙️ DevOps & Cloud
+### 💬 [NexChat](https://github.com/swatiriya/chat-app_devops) — Real-Time Messaging App
+Real-time chat with authentication, online presence and typing indicators, deployed through an automated pipeline.
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI/CD-2088FF?style=for-the-badge\&logo=github-actions\&logoColor=white)
+- Live messaging over **Socket.IO**
+- Jenkins CI/CD pipeline deploying Docker containers to **AWS**
 
-### 🛠️ Tools
+`React` `Node.js` `Socket.IO` `MongoDB` `Docker` `Jenkins` `AWS`
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
+### 🌾 [ParaliLink](https://github.com/swatiriya/YOUR-REPO) — Agricultural Resource Matching
+Connects farmers with industries that can use crop residue, offering a sustainable alternative to stubble burning.
+
+`React` `Node.js` `MongoDB` `PyMongo`
+
+### More projects
+| Project | Description | Stack |
+|---|---|---|
+| [🖥️ CPU Scheduling Simulator](https://github.com/swatiriya/cpu-scheduler) | Visual simulator for FCFS, SJF, Round Robin and Priority scheduling | Web |
+| [🛒 Shopping Cart](https://github.com/swatiriya/shopping_cart) | E-commerce app built on Laravel's MVC architecture | PHP, Laravel |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=swatiriya&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swatiriya&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=swatiriya&theme=github-dark-blue&hide_border=true" />
+</p>
 
 ---
 
 <p align="center">
-  ⚡ <i>Consistency, problem-solving, and systems thinking drive real engineering impact.</i>
+  <i>"Build. Automate. Deploy. Improve."</i><br/>
+  ⭐ If something here helped you, consider starring a repo!
 </p>
