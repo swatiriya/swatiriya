@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="www.linkedin.com/in/swati-rai14"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="swatirai.work@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  
 </p>
 
 ---
@@ -71,26 +71,7 @@ Connects farmers with industries that can use crop residue, offering a sustainab
 
 `React` `Node.js` `MongoDB` `PyMongo`
 
-### More projects
-| Project | Description | Stack |
-|---|---|---|
-| [🖥️ CPU Scheduling Simulator](https://github.com/swatiriya/cpu-scheduler) | Visual simulator for FCFS, SJF, Round Robin and Priority scheduling | Web |
-| [🛒 Shopping Cart](https://github.com/swatiriya/shopping_cart) | E-commerce app built on Laravel's MVC architecture | PHP, Laravel |
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=swatiriya&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swatiriya&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=swatiriya&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
 
 <p align="center">
   <i>"Build. Automate. Deploy. Improve."</i><br/>
