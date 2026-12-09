@@ -6,19 +6,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=I+automate+infrastructure+with+Terraform+%26+Ansible;I+ship+apps+through+CI%2FCD+pipelines;I+build+full-stack+apps+with+React+%26+Node.js;Build.+Automate.+Deploy.+Improve." alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE-Graduating_2027-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open_to-Internships_%26_Full--time_roles-brightgreen?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=swatiriya&label=Profile%20Views&color=0e75b6&style=flat-square" />
-</p>
 
-<p align="center">
-  <a href="www.linkedin.com/in/swati-rai14"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="swatirai.work@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  
-</p>
 
----
+
+
+
+
 
 ## ⚡ About Me
 
